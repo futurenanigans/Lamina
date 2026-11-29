@@ -13,9 +13,9 @@ jobs:
   build-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           global-json-file: global.json
           dotnet-version: |
@@ -31,7 +31,7 @@ jobs:
 
       - run: dotnet pack src/Lamina/Lamina.csproj -c Release --no-build -p:Version=${{ env.PACKAGE_VERSION }} -o artifacts/packages
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: packages
           path: artifacts/packages/*.*nupkg
@@ -44,9 +44,9 @@ jobs:
       matrix:
         framework: [net8.0, net9.0, net10.0, net11.0]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           global-json-file: global.json
 
@@ -63,14 +63,14 @@ jobs:
       run:
         working-directory: samples/Lamina.MinSdkConsumer
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: packages
           path: artifacts/packages
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 9.0.100
 
