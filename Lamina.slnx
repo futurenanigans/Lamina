@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lamina/Lamina.csproj" />
+    <Project Path="src/Lamina.Generator/Lamina.Generator.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/Lamina.Benchmarks/Lamina.Benchmarks.csproj" />
+    <Project Path="benchmarks/Lamina.Benchmarks.Handlers/Lamina.Benchmarks.Handlers.csproj" />
+    <Project Path="benchmarks/Lamina.Generator.Benchmarks/Lamina.Generator.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Lamina.AotSmoke/Lamina.AotSmoke.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lamina.Generator.Tests/Lamina.Generator.Tests.csproj" />
+    <Project Path="tests/Lamina.ScrutorParity.Tests/Lamina.ScrutorParity.Tests.csproj" />
+    <Project Path="tests/Lamina.Tests/Lamina.Tests.csproj" />
+    <Project Path="tests/Lamina.Tests.Platform/Lamina.Tests.Platform.csproj" />
+  </Folder>
+</Solution>

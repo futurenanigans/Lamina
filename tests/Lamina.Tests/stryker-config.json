@@ -1,0 +1,23 @@
+{
+  "stryker-config": {
+    "project": "Lamina.csproj",
+    "test-runner": "mtp",
+    "concurrency": 2,
+    "mutation-level": "Standard",
+    "coverage-analysis": "perTest",
+    "additional-timeout": 5000,
+    "reporters": [ "progress", "cleartext", "json", "html" ],
+    "thresholds": { "high": 80, "low": 60, "break": 0 },
+    "mutate": [
+      "**/*.cs",
+      "!**/obj/**",
+      "!**/*Exception.cs",
+      "!**/*Attribute.cs",
+      "!**/DecoratorFactory.cs",
+      "!**/RegisterAs.cs",
+      "!**/RegistrationStrategy.cs",
+      "!**/Generated/GeneratedDecorator.cs"
+    ],
+    "ignore-mutations": [ "string" ]
+  }
+}

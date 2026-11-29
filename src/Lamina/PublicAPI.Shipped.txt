@@ -1,0 +1,157 @@
+﻿#nullable enable
+Lamina.DecorateAttribute
+Lamina.DecorateAttribute.DecorateAttribute(System.Type! serviceType, System.Type! decoratorType) -> void
+Lamina.DecorateAttribute.DecoratorType.get -> System.Type!
+Lamina.DecorateAttribute.ServiceKey.get -> object?
+Lamina.DecorateAttribute.ServiceKey.set -> void
+Lamina.DecorateAttribute.ServiceType.get -> System.Type!
+Lamina.DecorateAttribute.WhenRegistered.get -> System.Type?
+Lamina.DecorateAttribute.WhenRegistered.set -> void
+Lamina.DecorateChainAttribute
+Lamina.DecorateChainAttribute.DecorateChainAttribute(System.Type! serviceType, params System.Type![]! decoratorTypes) -> void
+Lamina.DecorateChainAttribute.DecoratorTypes.get -> System.Type![]!
+Lamina.DecorateChainAttribute.ServiceKey.get -> object?
+Lamina.DecorateChainAttribute.ServiceKey.set -> void
+Lamina.DecorateChainAttribute.ServiceType.get -> System.Type!
+Lamina.DecorateChainAttribute.WhenRegistered.get -> System.Type?
+Lamina.DecorateChainAttribute.WhenRegistered.set -> void
+Lamina.DecorationException
+Lamina.DecorationException.DecorationException() -> void
+Lamina.DecorationException.DecorationException(string! message) -> void
+Lamina.DecorationException.DecorationException(string! message, System.Exception! innerException) -> void
+Lamina.DuplicateServiceRegistrationException
+Lamina.DuplicateServiceRegistrationException.DuplicateServiceRegistrationException() -> void
+Lamina.DuplicateServiceRegistrationException.DuplicateServiceRegistrationException(string! message) -> void
+Lamina.DuplicateServiceRegistrationException.DuplicateServiceRegistrationException(string! message, System.Exception! innerException) -> void
+Lamina.Generated.GeneratedActivation
+Lamina.Generated.GeneratedDecoration
+Lamina.Generated.GeneratedDecorator
+Lamina.Generated.GeneratedDecorator.GeneratedDecorator(System.Type! serviceType, System.Type! decoratorType) -> void
+Lamina.Generated.GeneratedDecorator.Required.init -> void
+Lamina.Generated.GeneratedDecorator.ServiceKey.init -> void
+Lamina.Generated.GeneratedDecorator.WhenRegistered.init -> void
+Lamina.Generated.GeneratedRegistration
+Lamina.IncludeAttribute
+Lamina.IncludeAttribute.IncludeAttribute(System.Type! registrations) -> void
+Lamina.IncludeAttribute.Registrations.get -> System.Type!
+Lamina.LaminaServiceCollectionExtensions
+Lamina.LaminaServiceProviderExtensions
+Lamina.NotServiceAttribute
+Lamina.NotServiceAttribute.NotServiceAttribute() -> void
+Lamina.RegisterAs
+Lamina.RegisterAs.Attributes = 5 -> Lamina.RegisterAs
+Lamina.RegisterAs.Default = 0 -> Lamina.RegisterAs
+Lamina.RegisterAs.ImplementedInterfaces = 2 -> Lamina.RegisterAs
+Lamina.RegisterAs.MatchingInterface = 4 -> Lamina.RegisterAs
+Lamina.RegisterAs.Self = 1 -> Lamina.RegisterAs
+Lamina.RegisterAs.SelfWithInterfaces = 3 -> Lamina.RegisterAs
+Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.Append = 0 -> Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.ReplaceAll = 5 -> Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.ReplaceImplementationType = 4 -> Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.ReplaceServiceType = 3 -> Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.Skip = 1 -> Lamina.RegistrationStrategy
+Lamina.RegistrationStrategy.Throw = 2 -> Lamina.RegistrationStrategy
+Lamina.ScanAttribute
+Lamina.ScanAttribute.As.get -> Lamina.RegisterAs
+Lamina.ScanAttribute.As.set -> void
+Lamina.ScanAttribute.AssemblyNameFilter.get -> string?
+Lamina.ScanAttribute.AssemblyNameFilter.set -> void
+Lamina.ScanAttribute.AssignableTo.get -> System.Type?
+Lamina.ScanAttribute.AssignableTo.set -> void
+Lamina.ScanAttribute.AssignableToAny.get -> System.Type![]?
+Lamina.ScanAttribute.AssignableToAny.set -> void
+Lamina.ScanAttribute.AsTypes.get -> System.Type![]?
+Lamina.ScanAttribute.AsTypes.set -> void
+Lamina.ScanAttribute.FromAssemblyDependenciesOf.get -> System.Type?
+Lamina.ScanAttribute.FromAssemblyDependenciesOf.set -> void
+Lamina.ScanAttribute.FromAssemblyOf.get -> System.Type?
+Lamina.ScanAttribute.FromAssemblyOf.set -> void
+Lamina.ScanAttribute.FromTypes.get -> System.Type![]?
+Lamina.ScanAttribute.FromTypes.set -> void
+Lamina.ScanAttribute.Handler.get -> string?
+Lamina.ScanAttribute.Handler.set -> void
+Lamina.ScanAttribute.InExactNamespaces.get -> string![]?
+Lamina.ScanAttribute.InExactNamespaces.set -> void
+Lamina.ScanAttribute.InExactNamespacesOf.get -> System.Type![]?
+Lamina.ScanAttribute.InExactNamespacesOf.set -> void
+Lamina.ScanAttribute.InNamespaces.get -> string![]?
+Lamina.ScanAttribute.InNamespaces.set -> void
+Lamina.ScanAttribute.InNamespacesOf.get -> System.Type![]?
+Lamina.ScanAttribute.InNamespacesOf.set -> void
+Lamina.ScanAttribute.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Lamina.ScanAttribute.Lifetime.set -> void
+Lamina.ScanAttribute.NotAsInterfaces.get -> System.Type![]?
+Lamina.ScanAttribute.NotAsInterfaces.set -> void
+Lamina.ScanAttribute.NotAssignableTo.get -> System.Type?
+Lamina.ScanAttribute.NotAssignableTo.set -> void
+Lamina.ScanAttribute.NotInNamespaces.get -> string![]?
+Lamina.ScanAttribute.NotInNamespaces.set -> void
+Lamina.ScanAttribute.NotInNamespacesOf.get -> System.Type![]?
+Lamina.ScanAttribute.NotInNamespacesOf.set -> void
+Lamina.ScanAttribute.NotTypeNameFilter.get -> string?
+Lamina.ScanAttribute.NotTypeNameFilter.set -> void
+Lamina.ScanAttribute.PublicOnly.get -> bool
+Lamina.ScanAttribute.PublicOnly.set -> void
+Lamina.ScanAttribute.ScanAttribute() -> void
+Lamina.ScanAttribute.ServiceKey.get -> object?
+Lamina.ScanAttribute.ServiceKey.set -> void
+Lamina.ScanAttribute.Strategy.get -> Lamina.RegistrationStrategy
+Lamina.ScanAttribute.Strategy.set -> void
+Lamina.ScanAttribute.TypeNameFilter.get -> string?
+Lamina.ScanAttribute.TypeNameFilter.set -> void
+Lamina.ScanAttribute.WithAttribute.get -> System.Type?
+Lamina.ScanAttribute.WithAttribute.set -> void
+Lamina.ScanAttribute.WithoutAttribute.get -> System.Type?
+Lamina.ScanAttribute.WithoutAttribute.set -> void
+Lamina.ServiceAttribute
+Lamina.ServiceAttribute.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Lamina.ServiceAttribute.Lifetime.set -> void
+Lamina.ServiceAttribute.ServiceAttribute() -> void
+Lamina.ServiceAttribute.ServiceAttribute(System.Type! serviceType) -> void
+Lamina.ServiceAttribute.ServiceKey.get -> object?
+Lamina.ServiceAttribute.ServiceKey.set -> void
+Lamina.ServiceAttribute.ServiceType.get -> System.Type?
+Lamina.ServiceAttribute<TService>
+Lamina.ServiceAttribute<TService>.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Lamina.ServiceAttribute<TService>.Lifetime.set -> void
+Lamina.ServiceAttribute<TService>.ServiceAttribute() -> void
+Lamina.ServiceAttribute<TService>.ServiceKey.get -> object?
+Lamina.ServiceAttribute<TService>.ServiceKey.set -> void
+Lamina.TryDecorateAttribute
+Lamina.TryDecorateAttribute.DecoratorType.get -> System.Type!
+Lamina.TryDecorateAttribute.ServiceKey.get -> object?
+Lamina.TryDecorateAttribute.ServiceKey.set -> void
+Lamina.TryDecorateAttribute.ServiceType.get -> System.Type!
+Lamina.TryDecorateAttribute.TryDecorateAttribute(System.Type! serviceType, System.Type! decoratorType) -> void
+Lamina.TryDecorateAttribute.WhenRegistered.get -> System.Type?
+Lamina.TryDecorateAttribute.WhenRegistered.set -> void
+Lamina.TryDecorateChainAttribute
+Lamina.TryDecorateChainAttribute.DecoratorTypes.get -> System.Type![]!
+Lamina.TryDecorateChainAttribute.ServiceKey.get -> object?
+Lamina.TryDecorateChainAttribute.ServiceKey.set -> void
+Lamina.TryDecorateChainAttribute.ServiceType.get -> System.Type!
+Lamina.TryDecorateChainAttribute.TryDecorateChainAttribute(System.Type! serviceType, params System.Type![]! decoratorTypes) -> void
+Lamina.TryDecorateChainAttribute.WhenRegistered.get -> System.Type?
+Lamina.TryDecorateChainAttribute.WhenRegistered.set -> void
+static Lamina.Generated.GeneratedActivation.GetKeyedServiceOrDefault<T>(System.IServiceProvider! provider, object? serviceKey, T defaultValue) -> T
+static Lamina.Generated.GeneratedActivation.GetServiceOrDefault<T>(System.IServiceProvider! provider, T defaultValue) -> T
+static Lamina.Generated.GeneratedDecoration.Apply(Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Lamina.Generated.GeneratedDecorator! decorator, System.Collections.Generic.IReadOnlyDictionary<System.Type!, System.Func<object!, System.IServiceProvider!, object!>?>! factories) -> void
+static Lamina.Generated.GeneratedRegistration.Add(Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.DependencyInjection.ServiceDescriptor! descriptor, Lamina.RegistrationStrategy strategy) -> void
+static Lamina.LaminaServiceCollectionExtensions.Decorate(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, System.Func<object!, object!>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.Decorate(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, System.Func<object!, System.IServiceProvider!, object!>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.Decorate<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Func<TService, System.IServiceProvider!, TService>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.Decorate<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Func<TService, TService>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.DecorateKeyed(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, object? serviceKey, System.Func<object!, System.IServiceProvider!, object!>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.DecorateKeyed<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, object? serviceKey, System.Func<TService, System.IServiceProvider!, TService>! decorator) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Lamina.LaminaServiceCollectionExtensions.IsDecoratedInner(this Microsoft.Extensions.DependencyInjection.ServiceDescriptor! descriptor) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorate(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, System.Func<object!, object!>! decorator) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorate(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, System.Func<object!, System.IServiceProvider!, object!>! decorator) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorate<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Func<TService, System.IServiceProvider!, TService>! decorator) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorate<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Func<TService, TService>! decorator) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorateKeyed(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Type! serviceType, object? serviceKey, System.Func<object!, System.IServiceProvider!, object!>! decorator) -> bool
+static Lamina.LaminaServiceCollectionExtensions.TryDecorateKeyed<TService>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, object? serviceKey, System.Func<TService, System.IServiceProvider!, TService>! decorator) -> bool
+static Lamina.LaminaServiceProviderExtensions.GetRequiredUndecoratedKeyedService<TService>(this System.IServiceProvider! provider, object? serviceKey) -> TService
+static Lamina.LaminaServiceProviderExtensions.GetRequiredUndecoratedService<TService>(this System.IServiceProvider! provider) -> TService
+static Lamina.LaminaServiceProviderExtensions.GetUndecoratedKeyedServices<TService>(this System.IServiceProvider! provider, object? serviceKey) -> System.Collections.Generic.IEnumerable<TService>!
+static Lamina.LaminaServiceProviderExtensions.GetUndecoratedServices<TService>(this System.IServiceProvider! provider) -> System.Collections.Generic.IEnumerable<TService>!

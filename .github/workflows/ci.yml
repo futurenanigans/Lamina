@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+  PACKAGE_VERSION: 0.0.0-ci.${{ github.run_number }}
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+          dotnet-version: |
+            8.0.x
+            9.0.x
+            10.0.x
+
+      - run: dotnet restore Lamina.slnx
+
+      - run: dotnet build Lamina.slnx -c Release --no-restore -p:Version=${{ env.PACKAGE_VERSION }} -p:ContinuousIntegrationBuild=true
+
+      - run: dotnet test --solution Lamina.slnx -c Release --no-build
+
+      - run: dotnet pack src/Lamina/Lamina.csproj -c Release --no-build -p:Version=${{ env.PACKAGE_VERSION }} -o artifacts/packages
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: packages
+          path: artifacts/packages/*.*nupkg
+          if-no-files-found: error
+
+  aot-smoke:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        framework: [net8.0, net9.0, net10.0, net11.0]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - run: sudo apt-get update && sudo apt-get install -y clang zlib1g-dev
+
+      - run: dotnet publish samples/Lamina.AotSmoke/Lamina.AotSmoke.csproj -c Release -r linux-x64 -f ${{ matrix.framework }}
+
+      - run: samples/Lamina.AotSmoke/bin/Release/${{ matrix.framework }}/linux-x64/publish/Lamina.AotSmoke
+
+  min-sdk:
+    needs: build-test
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: samples/Lamina.MinSdkConsumer
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: packages
+          path: artifacts/packages
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.100
+
+      - run: dotnet --version
+
+      - run: dotnet build -c Release -p:LaminaVersion=${{ env.PACKAGE_VERSION }}
+
+      - run: dotnet run -c Release --no-build -p:LaminaVersion=${{ env.PACKAGE_VERSION }}
